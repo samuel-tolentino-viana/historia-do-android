@@ -1,0 +1,202 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+@font-face {
+  font-family: droid-font;
+  src: url('fontes/idroid.otf') format('opentype');
+}
+
+:root {
+  --cor1: #c5ebd6;
+  --cor2: #3DDC84;
+  --cor3: #2EA66A;
+  --cor4: #1B5E20;
+  --cor5: #063d1e;
+  
+  --fonte-normal: Arial, Sans-Serif;
+  --font-destaque: droid-font, Arial, Sans-Serif;
+  
+      /* Aqui é a area onde ficam as variaveis, ficam dentro do root e assim que se declaram*/
+  
+}
+
+/*globais*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cor1);
+}
+
+/*quaisquer*/
+
+p, h3, h2{
+  padding: 12px 8px;
+}
+
+h2, h3 {
+  color: var(--cor5);
+  font-family: var(--font-destaque, Arial);
+  font-weight: normal;
+}
+
+strong {
+  color: var(--cor4);
+  font-weight: bold;
+}
+
+/*header*/
+
+header {
+  background-image:  linear-gradient(to right, var(--cor2), var(--cor5));
+  padding: 50px 12px 0 12px;
+  text-align: center;
+  color: white;
+}
+
+header h1 { 
+  font: normal normal 2.9em 'Bebas Neue';
+  text-shadow: 2px 2px black;
+}
+
+header p {
+  padding-top: 20px;
+  text-shadow: 2px 2px black;
+  max-width: 500px;
+  margin: auto;
+}
+
+header nav {
+  text-align: left;
+  padding: 38px 0 13px 1px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  padding-left: 12px;
+}
+
+header a:hover {
+  box-shadow: 4px 3px 6px var(--cor3);
+  background: var(--cor4);
+  padding: 12px 6px;
+  border-radius: 7px;
+  color: var(--cor1);
+  transition: .4s;
+}
+
+/*main*/
+
+main {
+  max-width: 849px;
+  background: white;
+  margin: auto;
+  padding: 20px 0;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  box-shadow: 0 0 20px #4b4b4bcb;
+}
+
+main a {
+  text-decoration: none;
+  background: var(--cor2);
+  color: var(--cor5);
+  padding: 0 5px;
+}
+
+main p {
+  text-align: justify;
+  
+  text-indent: 25px;
+  
+      /*tamanho do paragrafo*/
+  
+  line-height: 20px; 
+  
+      /*espaçamento de uma linha para outra*/
+  
+}
+
+/*article*/
+
+article {
+  padding: 8px;
+}
+
+article h3 {
+  background-image: linear-gradient(to right, var(--cor2), white);
+}
+
+article .conteudo-centro {
+  justify-content: center;
+  display: flex;
+  padding: 40px;
+}
+
+article .video {
+  background: var(--cor5);
+  margin: -8px;
+  padding: 20px;
+  padding-bottom: 50%;
+  position: relative;
+}
+
+.video iframe {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  width: 90%;
+  height: 90%;
+}
+
+/*com iframe de um video do youtube é muito difícil de alterar alguma coisa*/
+
+/*aside*/
+
+.container {
+  margin: 20px;
+}
+
+aside {
+  background: var(--cor2);
+  width: auto;
+  border-radius: 16px;
+  margin: auto;
+}
+
+aside h4 {
+  background: var(--cor5);
+  color: white;
+  height: 30px;
+  border-radius: 16px 16px 0 0;
+  padding-top: 6px;
+  padding-left: 9px;
+}
+
+aside p, li {
+  padding: 4px 8px;
+  line-height: 20px;
+}
+
+aside ul {
+  list-style-position: inside;
+  columns: 2;
+}
+
+/*footer*/
+
+footer {
+  background: var(--cor5);
+  color: #a5a5a5;
+  text-align: center;
+}
+
+footer strong {
+  color: white;
+}
